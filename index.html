@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoKit — En Acción · Cuida el planeta desde tu día a día</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C7 2 3 6 3 11c0 6 9 11 9 11s9-5 9-11c0-5-4-9-9-9Z" fill="#52B788"/><path d="M12 6c-2.5 3-2.5 8 0 12" stroke="#1B4332" stroke-width="1.4" stroke-linecap="round"/></svg>
+    <span class="brand-text">EcoKit<small class="brand-tagline">En Acción</small></span>
+  </div>
+  <nav class="links" id="navLinks">
+    <a href="#por-que">Por qué importa</a>
+    <a href="#reciclaje">Reciclaje</a>
+    <a href="#compost">Compost</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#reto">El reto</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-illustration" aria-hidden="true">
+    <svg viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice" style="width:100%;height:100%;">
+      <circle class="sun-glow" cx="1220" cy="140" r="90" fill="#F4D35E" opacity="0.55"/>
+      <path class="wave wave-1" d="M0 620 C 240 540 380 660 620 580 C 860 500 980 640 1200 560 C 1320 520 1440 560 1440 560 L1440 800 L0 800 Z" fill="#D9EDF5"/>
+      <path class="wave wave-2" d="M0 680 C 260 610 420 720 700 660 C 980 600 1120 700 1440 640 L1440 800 L0 800 Z" fill="#95D5B2" opacity="0.8"/>
+      <path class="wave wave-3" d="M0 740 C 300 700 520 760 780 720 C 1040 680 1240 750 1440 720 L1440 800 L0 800 Z" fill="#52B788"/>
+      <g opacity="0.9">
+        <path class="bush bush-1" d="M150 700 C150 650 190 620 190 620 C190 620 230 650 230 700 C230 720 210 730 190 730 C170 730 150 720 150 700Z" fill="#2D6A4F"/>
+        <path class="bush bush-2" d="M1000 720 C1000 670 1045 640 1045 640 C1045 640 1090 670 1090 720 C1090 742 1068 752 1045 752 C1022 752 1000 742 1000 720Z" fill="#1B4332" opacity="0.85"/>
+      </g>
+      <g class="floating-leaf" style="animation-delay:0s;">
+        <path d="M0 0c14-10 30-4 32 10 -14 10-30 4-32-10Z" fill="#74C69D" transform="translate(260,560) rotate(20)"/>
+      </g>
+      <g class="floating-leaf" style="animation-delay:-2s;">
+        <path d="M0 0c12-9 26-3 28 9 -12 9-26 3-28-9Z" fill="#52B788" transform="translate(1150,610) rotate(-15)"/>
+      </g>
+      <g class="floating-leaf" style="animation-delay:-4.5s;">
+        <path d="M0 0c10-7 22-3 24 8 -10 7-22 3-24-8Z" fill="#95D5B2" transform="translate(760,540) rotate(35)"/>
+      </g>
+      <g class="floating-leaf" style="animation-delay:-1s;">
+        <path d="M0 0c11-8 24-3 26 9 -11 8-24 3-26-9Z" fill="#2D6A4F" transform="translate(480,690) rotate(-25)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <span class="eyebrow">Bienvenido a EcoKit — En Acción</span>
+    <h1>Pequeños actos, <em>raíces</em> que sostienen el planeta</h1>
+    <p class="lead">Un espacio sencillo con ideas prácticas para cuidar el ambiente desde tu casa: reciclar mejor, hacer tu propio compost y convertir hábitos pequeños en un compromiso real.</p>
+    <div class="hero-actions">
+      <a href="#por-que" class="btn btn-primary">Empezar a explorar</a>
+      <a href="#reto" class="btn btn-ghost">Ir directo al reto</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="dot"></span> Desliza para descubrir más</div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="por-que">
+  <div class="section-head reveal">
+    <span class="eyebrow" style="color:var(--sky);">Por qué importa</span>
+    <h2>¿Por qué es importante cuidar el ambiente?</h2>
+    <p>Nuestras decisiones diarias, la basura que generamos, el agua que usamos, el transporte que elegimos, se acumulan e impactan directamente en los ecosistemas que nos sostienen.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal">
+      <div class="num">01</div>
+      <h3>Recursos limitados</h3>
+      <p>El agua limpia, los bosques y los suelos fértiles no son infinitos. Cuidarlos hoy asegura que sigan disponibles mañana.</p>
+    </div>
+    <div class="why-card reveal">
+      <div class="num">02</div>
+      <h3>Menos residuos, más equilibrio</h3>
+      <p>Cada objeto que reutilizamos o separamos correctamente evita que termine contaminando ríos, suelos y océanos.</p>
+    </div>
+    <div class="why-card reveal">
+      <div class="num">03</div>
+      <h3>Bienestar compartido</h3>
+      <p>Un ambiente sano significa aire más limpio, alimentos más seguros y comunidades más saludables para todos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RECYCLE TIPS -->
+<section class="tips" id="reciclaje">
+  <div class="section-head reveal">
+    <span class="eyebrow">Manos a la obra</span>
+    <h2>Tips para reciclar sin complicarte</h2>
+    <p>Separar la basura es más fácil cuando sabes exactamente dónde va cada cosa. Aquí tienes una guía rápida por tipo de material.</p>
+  </div>
+  <div class="tips-grid">
+    <div class="tip-card reveal">
+      <div class="tip-icon" style="background:#DCEFE0;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M6 8h12l-1 12H7L6 8Z" stroke="#1B4332" stroke-width="1.6"/><path d="M9 8V5a3 3 0 0 1 6 0v3" stroke="#1B4332" stroke-width="1.6"/></svg>
+      </div>
+      <span class="tag" style="background:var(--forest);">Papel</span>
+      <h3>Papel y cartón</h3>
+      <p>Dobla las cajas para ahorrar espacio y retira cinta adhesiva o restos de comida antes de reciclar.</p>
+    </div>
+    <div class="tip-card reveal">
+      <div class="tip-icon" style="background:#DDEEF7;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3v4M9 7h6l2 4v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-8l2-4Z" stroke="#1B4332" stroke-width="1.6"/></svg>
+      </div>
+      <span class="tag" style="background:var(--sky);">Plástico</span>
+      <h3>Envases plásticos</h3>
+      <p>Enjuaga rápidamente los envases y aplasta las botellas para que ocupen menos volumen en el contenedor.</p>
+    </div>
+    <div class="tip-card reveal">
+      <div class="tip-icon" style="background:#E4F5E9;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 3h6l1 5-1 2v9a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-9l-1-2 1-5Z" stroke="#1B4332" stroke-width="1.6"/></svg>
+      </div>
+      <span class="tag" style="background:var(--leaf);">Vidrio</span>
+      <h3>Vidrio</h3>
+      <p>Sepáralo por color si tu punto de acopio lo pide, y nunca lo mezcles con cerámica o espejos rotos.</p>
+    </div>
+    <div class="tip-card reveal">
+      <div class="tip-icon" style="background:#F2EBD9;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21c-4-3-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7-7 10Z" stroke="#8a6d3b" stroke-width="1.6"/></svg>
+      </div>
+      <span class="tag" style="background:#8a6d3b;">Orgánico</span>
+      <h3>Restos orgánicos</h3>
+      <p>Cáscaras, restos de fruta y verdura no van a la basura común: son el punto de partida de tu compost.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COMPOST -->
+<section class="compost" id="compost">
+  <div class="section-head reveal">
+    <span class="eyebrow" style="color:var(--leaf);">De la cocina a la tierra</span>
+    <h2>Cómo hacer compost paso a paso</h2>
+    <p>No necesitas un jardín enorme: con un recipiente, un poco de paciencia y estos cinco pasos puedes convertir tus residuos orgánicos en abono.</p>
+  </div>
+  <div class="compost-inner">
+    <div class="timeline" id="compostTimeline">
+      <div class="step reveal" data-step="1">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>Elige tu recipiente</h3>
+          <p>Puede ser un balde con tapa y agujeros para ventilación, o una composta de jardín si tienes espacio exterior.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-step="2">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>Alterna capas verdes y marrones</h3>
+          <p>Combina restos húmedos (cáscaras, café, verduras) con material seco (hojas secas, cartón, aserrín) en capas.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-step="3">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>Airea la mezcla</h3>
+          <p>Remueve el compost cada 3 o 4 días con una pala o palo para que el oxígeno acelere la descomposición.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-step="4">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h3>Controla la humedad</h3>
+          <p>Debe sentirse como una esponja húmeda: si está muy seco, añade agua; si está muy mojado, agrega hojas secas.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-step="5">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <h3>Espera y cosecha</h3>
+          <p>En 2 a 4 meses tendrás un abono oscuro y con olor a tierra, listo para nutrir tus plantas o macetas.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="compost-visual" aria-hidden="true">
+      <div class="compost-visual-sticky" id="compostVisualSticky">
+        <div>
+          <svg viewBox="0 0 220 300">
+            <defs>
+              <clipPath id="compostFillClip">
+                <rect id="compostFillRect" x="30" y="300" width="160" height="0" rx="10"/>
+              </clipPath>
+              <linearGradient id="fillGradient" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0%" stop-color="#8a6d3b"/>
+                <stop offset="55%" stop-color="#52B788"/>
+                <stop offset="100%" stop-color="#1B4332"/>
+              </linearGradient>
+            </defs>
+
+            <!-- steam -->
+            <g class="compost-steam">
+              <path d="M85 66 q6 -14 0 -26 q-6 -12 0 -24"/>
+              <path d="M110 66 q6 -14 0 -26 q-6 -12 0 -24"/>
+              <path d="M135 66 q6 -14 0 -26 q-6 -12 0 -24"/>
+            </g>
+
+            <!-- bin body -->
+            <path d="M28 90 L36 285 a10 10 0 0 0 10 10 h108 a10 10 0 0 0 10 -10 L192 90 Z"
+                  fill="none" stroke="#1B4332" stroke-width="6" stroke-linejoin="round"/>
+            <!-- bin lid -->
+            <rect x="18" y="72" width="184" height="20" rx="8" fill="#1B4332"/>
+            <rect x="96" y="52" width="28" height="20" rx="6" fill="#1B4332"/>
+            <!-- ventilation holes -->
+            <circle cx="60" cy="140" r="4" fill="#1B4332" opacity="0.4"/>
+            <circle cx="160" cy="140" r="4" fill="#1B4332" opacity="0.4"/>
+            <circle cx="60" cy="200" r="4" fill="#1B4332" opacity="0.4"/>
+            <circle cx="160" cy="200" r="4" fill="#1B4332" opacity="0.4"/>
+
+            <!-- growing fill, clipped to bin interior shape -->
+            <g clip-path="url(#compostFillClip)">
+              <rect x="34" y="94" width="152" height="200" fill="url(#fillGradient)"/>
+            </g>
+
+            <!-- decomposing bits that appear per step -->
+            <g class="compost-bit" data-bit="1"><ellipse cx="70" cy="270" rx="12" ry="7" fill="#E9C46A"/></g>
+            <g class="compost-bit" data-bit="2"><path d="M120 260 q10 -10 20 0 q-10 10 -20 0Z" fill="#74C69D"/></g>
+            <g class="compost-bit" data-bit="3"><circle cx="95" cy="230" r="8" fill="#8a6d3b"/></g>
+            <g class="compost-bit" data-bit="4"><ellipse cx="145" cy="205" rx="10" ry="6" fill="#95D5B2"/></g>
+            <g class="compost-worm" data-bit="5">
+              <path d="M75 190 q8 -8 16 0 q8 8 16 0" fill="none" stroke="#d97b6c" stroke-width="5" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <p class="compost-caption" id="compostCaption">Paso 1 de 5 · comenzando el compost</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits" id="beneficios">
+  <div class="section-head reveal">
+    <span class="eyebrow" style="color:var(--leaf-light);">Lo que ganamos</span>
+    <h2>Beneficios del reciclaje y el compost</h2>
+    <p>Estas dos prácticas, aunque simples, generan un efecto real sobre el ambiente y también sobre tu día a día.</p>
+  </div>
+  <div class="benefit-cols">
+    <div class="benefit-col reveal">
+      <h3>Reciclar</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reduce la cantidad de basura que llega a los rellenos sanitarios.</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ahorra energía y recursos naturales al fabricar productos nuevos.</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Disminuye la contaminación de ríos, suelos y océanos.</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Genera empleo local en plantas de reciclaje y reutilización.</li>
+      </ul>
+    </div>
+    <div class="benefit-col reveal">
+      <h3>Compostar</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reduce hasta un 30% la basura orgánica que generas en casa.</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Produce abono natural, sin químicos, para tus plantas.</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mejora la retención de agua y la salud del suelo.</li>
+        <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Evita la liberación de gases de efecto invernadero en vertederos.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CHALLENGE -->
+<section class="challenge" id="reto">
+  <span class="eyebrow">Tu compromiso</span>
+  <h2>Elige tu reto de esta semana</h2>
+  <p>No hace falta cambiarlo todo de golpe. Marca los compromisos que quieres intentar y observa cómo tu árbol va creciendo.</p>
+
+  <div class="challenge-wrap">
+    <div class="tree-box">
+      <svg id="treeSvg" viewBox="0 0 200 240" width="220" height="260">
+        <ellipse cx="100" cy="228" rx="70" ry="10" fill="#0f2a1c"/>
+        <rect x="92" y="140" width="16" height="90" rx="6" fill="#6b4226"/>
+        <circle class="leaf-node" data-i="0" cx="100" cy="150" r="0" fill="#95D5B2"/>
+        <circle class="leaf-node" data-i="1" cx="72" cy="128" r="0" fill="#74C69D"/>
+        <circle class="leaf-node" data-i="2" cx="128" cy="128" r="0" fill="#74C69D"/>
+        <circle class="leaf-node" data-i="3" cx="58" cy="95" r="0" fill="#52B788"/>
+        <circle class="leaf-node" data-i="4" cx="142" cy="95" r="0" fill="#52B788"/>
+        <circle class="leaf-node" data-i="4b" cx="100" cy="80" r="0" fill="#2D6A4F"/>
+      </svg>
+    </div>
+
+    <div class="checklist" id="checklist">
+      <label class="check-item" data-i="0">
+        <span class="check-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="check-text">Voy a separar mi basura en orgánico, reciclable y no reciclable.</span>
+      </label>
+      <label class="check-item" data-i="1">
+        <span class="check-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="check-text">Voy a empezar un compost pequeño, aunque sea en un balde.</span>
+      </label>
+      <label class="check-item" data-i="2">
+        <span class="check-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="check-text">Voy a reducir el uso de bolsas y envases plásticos de un solo uso.</span>
+      </label>
+      <label class="check-item" data-i="3">
+        <span class="check-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="check-text">Voy a enseñarle a alguien más cómo reciclar correctamente.</span>
+      </label>
+      <label class="check-item" data-i="4">
+        <span class="check-box"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="check-text">Voy a llevar mis propios envases al comprar o pedir comida.</span>
+      </label>
+      <p class="progress-label" id="progressLabel">Tu árbol de compromisos: <b>0 de 5</b> hojas creciendo.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C7 2 3 6 3 11c0 6 9 11 9 11s9-5 9-11c0-5-4-9-9-9Z" fill="#95D5B2"/><path d="M12 6c-2.5 3-2.5 8 0 12" stroke="#0c2118" stroke-width="1.2" stroke-linecap="round"/></svg>
+    <span class="brand-text">EcoKit<small class="brand-tagline">En Acción</small></span>
+  </div>
+  <small>Hecho con cariño por el planeta 🌱 · Comparte estos tips con alguien más.</small>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
